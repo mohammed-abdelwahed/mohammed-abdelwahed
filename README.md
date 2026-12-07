@@ -12,6 +12,7 @@
 
 - [Arabic Champions Adventure](https://mohammed-abdelwahed.github.io/arabic-champions-grade4/): an Arabic learning game for grade 4.
 - [English Champions](https://mohammed-abdelwahed.github.io/english-champions/): an English learning game for Primary 1 to Prep 3, with story worlds, guide characters, mini-lessons and review of tricky words.
+- [Music Champions](https://mohammed-abdelwahed.github.io/music-champions-oman/): a musical skills learning game for grades 1 to 4 in Oman.
 
 ## Pillars
 
