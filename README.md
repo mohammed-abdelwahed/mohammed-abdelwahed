@@ -1,23 +1,24 @@
 # Hi, I'm Mohammed Abdelwahed | محمد عبد الواحد
 
-**Software engineer and entrepreneur. Think Beyond - فكّر أبعد**
+**Software engineer and founder. Think Beyond - فكّر أبعد**
 
-- Programming since 2007: accounting, POS/cashier, school-management and law-office-management systems.
-- Founder of **Digital Nuqta**: websites, hosting, QR menus and digital services.
-- Teaching cyber security online: workshops, lives and the weekly show "ما وراء السبورة" (Beyond the Board) for teachers.
-- Building educational games for schools in Oman.
-- Languages: Arabic (native), English (excellent).
+I have been building software since 2007, from accounting, POS/cashier and school-management systems to law-office management. Today I build websites, QR menus and web apps through **Digital Nuqta**, and educational games for schools in Oman.
+
+## What I build
+- **Business systems:** accounting, POS/cashier, school management, law-office management.
+- **Web:** websites, hosting, QR menus and digital services for small businesses.
+- **Educational web apps:** Arabic-first learning games that run in any browser with no install and no tracking.
+- **Security:** I teach cyber security online (workshops and lives).
 
 ## Featured projects
+| Project | What it is | Live | Code |
+|---|---|---|---|
+| Arabic Champions Adventure | Grade 4 Arabic game: 20 days, 120 challenges, teacher dashboard | [Play](https://mohammed-abdelwahed.github.io/arabic-champions-grade4/) | [Repo](https://github.com/mohammed-abdelwahed/arabic-champions-grade4) |
+| English Champions | English game for Primary 1 to Prep 3, bilingual UI | [Play](https://mohammed-abdelwahed.github.io/english-champions/) | [Repo](https://github.com/mohammed-abdelwahed/english-champions) |
+| Music Champions | Musical Skills game for grades 1 to 4 in Oman | [Play](https://mohammed-abdelwahed.github.io/music-champions-oman/) | [Repo](https://github.com/mohammed-abdelwahed/music-champions-oman) |
 
-- [Arabic Champions Adventure](https://mohammed-abdelwahed.github.io/arabic-champions-grade4/): an Arabic learning game for grade 4.
-- [English Champions](https://mohammed-abdelwahed.github.io/english-champions/): an English learning game for Primary 1 to Prep 3, with story worlds, guide characters, mini-lessons and review of tricky words.
-- [Music Champions](https://mohammed-abdelwahed.github.io/music-champions-oman/): a musical skills learning game for grades 1 to 4 in Oman.
+## Stack
+TypeScript, React, JavaScript, HTML/CSS, esbuild, GitHub Pages. Languages: Arabic (native), English (excellent).
 
-## Pillars
-
-Knowledge | Technology | Security | Future
-
-## Find me
-
-[YouTube](https://www.youtube.com/@Muhammed-Abdelwahed) | [Instagram](https://instagram.com/mohammed.abdelwahed) | [Facebook](https://www.facebook.com/profile.php?id=61591021850564) | [WhatsApp](https://wa.me/96871787129)
+## Work with me
+Websites, QR menus and custom web tools: [WhatsApp](https://wa.me/96871787129)
