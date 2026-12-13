@@ -2,12 +2,12 @@
 
 **Software engineer and founder. Think Beyond - فكّر أبعد**
 
-I have been building software since 2007, from accounting, POS/cashier and school-management systems to law-office management. Today I build business systems for companies in Oman and Egypt through **Digital Nuqta**, Arabic-first educational games, and teach cyber security online.
+I have been building software since 2007, from accounting, POS/cashier and school-management systems to law-office management. Today I build business systems for companies in Oman, Egypt and Saudi Arabia through **Digital Nuqta**, Arabic-first educational games, and teach cyber security online.
 
 ## Focus areas
 
 - **Educational web apps:** Arabic-first, RTL learning games that run in any browser with no install and no tracking.
-- **Digital Nuqta business systems:** ERP for trading and distribution, school management, beauty-salon management, and law-firm management for Oman and Egypt.
+- **Digital Nuqta business systems:** ERP for trading and distribution, school management, beauty-salon management, and law-firm management for Oman, Egypt and Saudi Arabia.
 - **Digital services:** websites, QR menus, hosting, and practical web tools for small businesses.
 - **Security education:** cyber security workshops and live sessions.
 
@@ -15,7 +15,7 @@ I have been building software since 2007, from accounting, POS/cashier and schoo
 
 ### Digital Nuqta programs
 
-Arabic business systems for Oman and Egypt, sold as a one-time payment with a permanent licence. The repositories below are product showcase pages; the systems themselves are proprietary.
+Arabic business systems for Oman, Egypt and Saudi Arabia, sold as a one-time payment with a permanent licence. The repositories below are product showcase pages; the systems themselves are proprietary.
 
 | Program | What it is | Product page | Repository |
 |---|---|---|---|
