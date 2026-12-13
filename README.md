@@ -2,16 +2,28 @@
 
 **Software engineer and founder. Think Beyond - فكّر أبعد**
 
-I have been building software since 2007, from accounting, POS/cashier and school-management systems to law-office management. Today I focus on Arabic-first educational games, practical web tools for small businesses in Oman through **Digital Nuqta**, and teaching cyber security online.
+I have been building software since 2007, from accounting, POS/cashier and school-management systems to law-office management. Today I build business systems for companies in Oman and Egypt through **Digital Nuqta**, Arabic-first educational games, and teach cyber security online.
 
 ## Focus areas
 
 - **Educational web apps:** Arabic-first, RTL learning games that run in any browser with no install and no tracking.
-- **Digital Nuqta:** websites, QR menus, hosting, and digital services for small businesses in Oman.
-- **Business systems:** accounting, POS/cashier, school management, and law-office management.
+- **Digital Nuqta business systems:** ERP for trading and distribution, school management, and beauty-salon management for Oman and Egypt.
+- **Digital services:** websites, QR menus, hosting, and practical web tools for small businesses.
 - **Security education:** cyber security workshops and live sessions.
 
 ## Featured projects
+
+### Digital Nuqta programs
+
+Arabic business systems for Oman and Egypt, sold as a one-time payment with a permanent licence. The repositories below are product showcase pages; the systems themselves are proprietary.
+
+| Program | What it is | Product page | Repository |
+|---|---|---|---|
+| NuqtaCore ERP \| نقطة كور | ERP for trading, distribution, wholesale and multi-branch retail: purchasing, inventory, sales/POS, collection and reports | [Open](https://mohammed-abdelwahed.github.io/nuqtacore-erp/) | [Repo](https://github.com/mohammed-abdelwahed/nuqtacore-erp) |
+| Nuqta School Management \| نظام نقطة لإدارة المدارس | Students, admission, attendance, exams, grades, fees, staff and a parent portal for private schools and kindergartens | [Open](https://mohammed-abdelwahed.github.io/nuqta-school-management/) | [Repo](https://github.com/mohammed-abdelwahed/nuqta-school-management) |
+| Nuqta Salon Management \| نظام نقطة لصالونات التجميل | Bookings, POS, clients, services, products, memberships and staff commissions for salons and spas | [Open](https://mohammed-abdelwahed.github.io/nuqta-salon-management/) | [Repo](https://github.com/mohammed-abdelwahed/nuqta-salon-management) |
+
+### Educational and small-business projects
 
 | Project | What it is | Live | Code |
 |---|---|---|---|
@@ -26,11 +38,12 @@ I have been building software since 2007, from accounting, POS/cashier and schoo
 - Arabic and RTL interfaces designed for the people who actually use them.
 - Privacy-conscious educational apps: progress stays in the student's browser where applicable.
 - Static, fast deployments on GitHub Pages, with TypeScript/React source where the project needs it.
+- Laravel business systems with role-based permissions, demo data and security review before release.
 
 ## Stack
 
-TypeScript, React, JavaScript, HTML/CSS, esbuild, GitHub Pages. Languages: Arabic (native), English (excellent).
+PHP, Laravel, MySQL, TypeScript, React, JavaScript, HTML/CSS, esbuild, GitHub Pages. Languages: Arabic (native), English (excellent).
 
 ## Work with me
 
-Websites, QR menus, educational web apps, and custom web tools: [WhatsApp](https://wa.me/96871787129)
+Business systems, websites, QR menus, educational web apps, and custom web tools: [WhatsApp](https://wa.me/96871787129)
