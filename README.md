@@ -7,7 +7,7 @@ I have been building software since 2007, from accounting, POS/cashier and schoo
 ## Focus areas
 
 - **Educational web apps:** Arabic-first, RTL learning games that run in any browser with no install and no tracking.
-- **Digital Nuqta business systems:** ERP for trading and distribution, school management, and beauty-salon management for Oman and Egypt.
+- **Digital Nuqta business systems:** ERP for trading and distribution, school management, beauty-salon management, and law-firm management for Oman and Egypt.
 - **Digital services:** websites, QR menus, hosting, and practical web tools for small businesses.
 - **Security education:** cyber security workshops and live sessions.
 
@@ -22,6 +22,7 @@ Arabic business systems for Oman and Egypt, sold as a one-time payment with a pe
 | NuqtaCore ERP \| نقطة كور | ERP for trading, distribution, wholesale and multi-branch retail: purchasing, inventory, sales/POS, collection and reports | [Open](https://mohammed-abdelwahed.github.io/nuqtacore-erp/) | [Repo](https://github.com/mohammed-abdelwahed/nuqtacore-erp) |
 | Nuqta School Management \| نظام نقطة لإدارة المدارس | Students, admission, attendance, exams, grades, fees, staff and a parent portal for private schools and kindergartens | [Open](https://mohammed-abdelwahed.github.io/nuqta-school-management/) | [Repo](https://github.com/mohammed-abdelwahed/nuqta-school-management) |
 | Nuqta Salon Management \| نظام نقطة لصالونات التجميل | Bookings, POS, clients, services, products, memberships and staff commissions for salons and spas | [Open](https://mohammed-abdelwahed.github.io/nuqta-salon-management/) | [Repo](https://github.com/mohammed-abdelwahed/nuqta-salon-management) |
+| Nuqta Law Firm ERP \| نظام نقطة لمكاتب المحاماة | Cases, sessions, clients, opponents, conflict-of-interest check, documents and a client portal for law firms | [Open](https://mohammed-abdelwahed.github.io/nuqta-law-firm-erp/) | [Repo](https://github.com/mohammed-abdelwahed/nuqta-law-firm-erp) |
 
 ### Educational and small-business projects
 
