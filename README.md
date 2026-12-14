@@ -7,7 +7,7 @@ I have been building software since 2007, from accounting, POS/cashier and schoo
 ## Focus areas
 
 - **Educational web apps:** Arabic-first, RTL learning games that run in any browser with no install and no tracking.
-- **Digital Nuqta business systems:** ERP for trading and distribution, school management, beauty-salon management, and law-firm management for Oman, Egypt and Saudi Arabia.
+- **Digital Nuqta business systems:** ERP for trading and distribution, school management, beauty-salon management, law-firm management, and car-rental management for Oman, Egypt and Saudi Arabia.
 - **Digital services:** websites, QR menus, hosting, and practical web tools for small businesses.
 - **Security education:** cyber security workshops and live sessions.
 
@@ -23,6 +23,7 @@ Arabic business systems for Oman, Egypt and Saudi Arabia, sold as a one-time pay
 | Nuqta School Management \| نظام نقطة لإدارة المدارس | Students, admission, attendance, exams, grades, fees, staff and a parent portal for private schools and kindergartens | [Open](https://mohammed-abdelwahed.github.io/nuqta-school-management/) | [Repo](https://github.com/mohammed-abdelwahed/nuqta-school-management) |
 | Nuqta Salon Management \| نظام نقطة لصالونات التجميل | Bookings, POS, clients, services, products, memberships and staff commissions for salons and spas | [Open](https://mohammed-abdelwahed.github.io/nuqta-salon-management/) | [Repo](https://github.com/mohammed-abdelwahed/nuqta-salon-management) |
 | Nuqta Law Firm ERP \| نظام نقطة لمكاتب المحاماة | Cases, sessions, clients, opponents, conflict-of-interest check, documents and a client portal for law firms | [Open](https://mohammed-abdelwahed.github.io/nuqta-law-firm-erp/) | [Repo](https://github.com/mohammed-abdelwahed/nuqta-law-firm-erp) |
+| Nuqta AutoRent \| نقطة أوتو رينت | Fleet, customers, rental contracts, payments, maintenance, fines, invoices and accounting for car-rental companies | [Open](https://mohammed-abdelwahed.github.io/nuqta-autorent/) | [Repo](https://github.com/mohammed-abdelwahed/nuqta-autorent) |
 
 ### Educational and small-business projects
 
