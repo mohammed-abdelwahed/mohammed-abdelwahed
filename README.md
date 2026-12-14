@@ -32,6 +32,7 @@ Arabic business systems for Oman, Egypt and Saudi Arabia, sold as a one-time pay
 | Arabic Champions Adventure | Grade 4 Arabic game for Oman: 20 stations, 120 challenges, teacher dashboard | [Play](https://mohammed-abdelwahed.github.io/arabic-champions-grade4/) | [Code](https://github.com/mohammed-abdelwahed/arabic-champions-grade4) |
 | English Champions | Bilingual English game for Primary 1 to Preparatory 3 in Egypt | [Play](https://mohammed-abdelwahed.github.io/english-champions/) | [Code](https://github.com/mohammed-abdelwahed/english-champions) |
 | Music Champions | Musical Skills game for Grades 1 to 4 in Oman | [Play](https://mohammed-abdelwahed.github.io/music-champions-oman/) | [Code](https://github.com/mohammed-abdelwahed/music-champions-oman) |
+| Cyber Champions \| أبطال الأمن السيبراني | Arabic interactive cyber-security training: 18 realistic challenges on phishing, passwords, social engineering, malware, privacy and networks | [Play](https://mohammed-abdelwahed.github.io/cyber-champions/) | [Code](https://github.com/mohammed-abdelwahed/cyber-champions) |
 | Shawaya Blady menu | Mobile-friendly Arabic QR menu with WhatsApp ordering | [Open](https://mohammed-abdelwahed.github.io/shawaya-blady-menu/) | [Code](https://github.com/mohammed-abdelwahed/shawaya-blady-menu) |
 
 ## How I build
